@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Origin", "operation": "remove" },
+        { "header": "Referer", "operation": "remove" },
+        {
+          "header": "User-Agent",
+          "operation": "set",
+          "value": "com.google.ios.youtube/20.10.4 (iPhone16,2; U; CPU iOS 18_3_2 like Mac OS X;)"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||youtube.com/youtubei/v1/player*_yt2md=ios",
+      "resourceTypes": ["xmlhttprequest", "other"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Origin", "operation": "remove" },
+        { "header": "Referer", "operation": "remove" },
+        {
+          "header": "User-Agent",
+          "operation": "set",
+          "value": "com.google.android.youtube/20.10.38 (Linux; U; Android 14) gzip"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||youtube.com/youtubei/v1/player*_yt2md=android",
+      "resourceTypes": ["xmlhttprequest", "other"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Origin", "operation": "remove" },
+        { "header": "Referer", "operation": "remove" },
+        {
+          "header": "User-Agent",
+          "operation": "set",
+          "value": "com.google.ios.youtube/20.10.4 (iPhone16,2; U; CPU iOS 18_3_2 like Mac OS X;)"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||youtube.com/api/timedtext*_yt2md=ios",
+      "resourceTypes": ["xmlhttprequest", "other"]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "Origin", "operation": "remove" },
+        { "header": "Referer", "operation": "remove" },
+        {
+          "header": "User-Agent",
+          "operation": "set",
+          "value": "com.google.android.youtube/20.10.38 (Linux; U; Android 14) gzip"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||youtube.com/api/timedtext*_yt2md=android",
+      "resourceTypes": ["xmlhttprequest", "other"]
+    }
+  }
+]
